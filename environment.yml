@@ -1,0 +1,7 @@
+name: evolve-lab
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - jupyterlab
+      - pandas
